@@ -1,10 +1,10 @@
 module github.com/halogenhq/halogen-maps/go
 
-go 1.27
+go 1.27.5
 
 require (
 	go.laravel.com v0.7.0
-	halogenhq.dev/halogen v0.10.0
+	halogenhq.dev/halogen v0.10.1
 )
 
 require (
